@@ -1,8 +1,5 @@
-module github.com/wowchemy/starter-academic
+module github.com/lzr6778/starter-academic
 
-go 1.15
+go 1.19
 
-require (
-	github.com/wowchemy/wowchemy-hugo-modules/netlify-cms-academic v0.0.0-20210127225730-4ac1c6aa1a40
-	github.com/wowchemy/wowchemy-hugo-modules/wowchemy v0.0.0-20210127225730-4ac1c6aa1a40
-)
+require github.com/HugoBlox/kit/modules/blox v0.0.0-20260527025321-61f41d3667f1

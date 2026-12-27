@@ -1,0 +1,3 @@
+<rss version="2.0"><channel><title>Zuorui Lyu | Selected publications</title><link>{{ site.BaseURL }}</link><description>Journal articles in coastal engineering</description>
+{{ range hugo.Data.journals.papers }}<item><title>{{ .title }}</title><link>https://doi.org/{{ .doi }}</link><guid>https://doi.org/{{ .doi }}</guid><description>{{ .journal }} · {{ .year }}</description></item>{{ end }}
+</channel></rss>

@@ -1,0 +1,25 @@
+backend:
+  name: git-gateway
+  branch: master
+  squash_merges: true
+media_folder: static/media
+public_folder: /media
+collections:
+  - name: research
+    label: Research
+    files:
+      - name: journals
+        label: Selected publications
+        file: data/journals.json
+        format: json
+        fields:
+          - name: papers
+            label: Papers
+            widget: list
+            fields:
+              - {name: title, label: Title, widget: string}
+              - {name: year, label: Year, widget: number}
+              - {name: journal, label: Journal, widget: string}
+              - {name: ref, label: Volume and pages, widget: string}
+              - {name: doi, label: DOI, widget: string}
+              - {name: authors, label: Authors, widget: list}

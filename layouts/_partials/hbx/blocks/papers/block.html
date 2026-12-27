@@ -1,0 +1,5 @@
+<div class="wrap"><div class="heading"><h2>Selected publications</h2><a href="https://scholar.google.com/citations?user=KYIx6t0AAAAJ&amp;hl=en">All papers on Scholar ↗</a></div>
+{{ range hugo.Data.journals.papers }}
+<a class="paper" href="https://doi.org/{{ .doi }}"><time>{{ .year }}</time><div><b>{{ .journal }}</b> · {{ .ref }}<h3>{{ .title }}</h3>
+{{ range $i, $a := .authors }}{{ if $i }}, {{ end }}{{ if eq $a "Z. Lyu" }}<strong>{{ $a }}</strong>{{ else }}{{ $a }}{{ end }}{{ end }}</div><span>DOI ↗</span></a>
+{{ end }}</div>

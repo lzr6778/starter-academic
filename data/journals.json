@@ -1,0 +1,70 @@
+{"papers":[
+  {
+    "title": "Freak wave in a two-dimensional directional wavefield with bottom topography change. Part II. Oblique incident waves and crossing waves",
+    "doi": "10.1017/jfm.2026.11790",
+    "journal": "Journal of Fluid Mechanics",
+    "year": 2026,
+    "ref": "1038, A48",
+    "authors": [
+      "Z. Lyu",
+      "N. Mori"
+    ]
+  },
+  {
+    "title": "Projected wave changes along the Suruga Coast using ensemble wave simulations forced by d4PDF",
+    "doi": "10.2208/jscejj.26-17148",
+    "journal": "Japanese Journal of JSCE",
+    "year": 2026,
+    "ref": "82 (17), 26-17148",
+    "authors": [
+      "A. Nagai",
+      "J. Ninomiya",
+      "S. Umeda",
+      "Z. Lyu",
+      "T. Shimura",
+      "H. Kubota",
+      "R. Nomura",
+      "T. Ooie",
+      "R. Okajima",
+      "K. Kumagai",
+      "N. Mori"
+    ]
+  },
+  {
+    "title": "Projection of freak waves along global coast under climate change based on d4PDF dataset",
+    "doi": "10.2208/journalofjsce.25-17209",
+    "journal": "Journal of JSCE",
+    "year": 2025,
+    "ref": "13 (2), 25-17209",
+    "authors": [
+      "Z. Lyu",
+      "N. Mori",
+      "T. Shimura"
+    ]
+  },
+  {
+    "title": "Multipole solution with nonlinear pressure loss for oblique waves action on a submerged partially perforated semi-circular breakwater",
+    "doi": "10.1016/j.oceaneng.2023.116487",
+    "journal": "Ocean Engineering",
+    "year": 2024,
+    "ref": "291, 116487",
+    "authors": [
+      "Z. Lyu",
+      "Y. Liu",
+      "H. Li",
+      "N. Mori"
+    ]
+  },
+  {
+    "title": "Freak wave in a two-dimensional directional wavefield with bottom topography change. Part 1. Normal incidence wave",
+    "doi": "10.1017/jfm.2023.73",
+    "journal": "Journal of Fluid Mechanics",
+    "year": 2023,
+    "ref": "959, A19",
+    "authors": [
+      "Z. Lyu",
+      "N. Mori",
+      "H. Kashima"
+    ]
+  }
+]}
